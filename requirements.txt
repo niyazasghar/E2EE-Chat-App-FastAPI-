@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-jose
+cryptography
+websockets
+requests
